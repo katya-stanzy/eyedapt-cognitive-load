@@ -1,0 +1,30 @@
+# Dataset files — download from OSF (see README)
+real_time_data.csv
+real_time_data.zip
+combined_experiment_data.csv
+offline_data.csv
+offline_data_scores.csv
+nasa_tlx_old.csv
+
+# Source publication PDF
+2512.17882v3.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+.env
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
